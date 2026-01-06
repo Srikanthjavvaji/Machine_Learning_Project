@@ -1,0 +1,8 @@
+flask
+gunicorn
+joblib
+scikit-learn
+tldextract
+python-whois
+requests
+
