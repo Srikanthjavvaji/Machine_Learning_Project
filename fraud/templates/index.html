@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>URL Fraud Detection</title>
+</head>
+<body>
+<h2>URL Fraud Detection System</h2>
+
+<form method="post" action="/predict">
+    <input type="text" name="url" placeholder="Enter URL" required>
+    <button type="submit">Check</button>
+</form>
+
+{% if prediction %}
+<h3>Result: {{ prediction }}</h3>
+{% endif %}
+</body>
+</html>
